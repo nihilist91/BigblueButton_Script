@@ -1,0 +1,25 @@
+# Downloaded recordings
+*.webm
+*.mp4
+*.mkv
+
+# Meeting ID directories (default output)
+*-*/
+
+# Temporary files
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+__pycache__/
