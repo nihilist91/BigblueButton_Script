@@ -32,7 +32,7 @@ Available in both **Bash** and **Python** versions for maximum compatibility.
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/BigblueButton_Script.git
+git clone https://github.com/nihilist91/BigblueButton_Script.git
 cd BigblueButton_Script
 ```
 
